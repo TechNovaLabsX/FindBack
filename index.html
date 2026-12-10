@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>FindBack | Lost and found notebook</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head><body><main>
+<header><p class="eyebrow">LOST AND FOUND NOTEBOOK</p><h1>FindBack</h1><p>Log a missing or found object. Compare possible pairs using the category, public landmark, and date.</p><p class="notice"><strong>Private to this browser only.</strong> Nothing is posted or shared. Do not add faces, personal details, addresses, or identifying documents. Check an item's identity yourself before returning it.</p></header>
+<div class="layout"><section><h2 id="form-title">Log an item</h2><form id="entry">
+<label>Record type <select id="kind"><option>Lost</option><option>Found</option></select></label>
+<label>Item name <input id="name" required maxlength="80" placeholder="e.g. Blue umbrella"></label>
+<label>Category <select id="category"><option>Accessories</option><option>Electronics</option><option>Books</option><option>Bags</option><option>Other</option></select></label>
+<label>Public landmark <input id="landmark" required maxlength="100" placeholder="e.g. Central Library"></label>
+<label>Date <input id="date" type="date" required></label>
+<label>Object photo (optional) <input id="photo" type="file" accept="image/jpeg,image/png,image/webp"></label>
+<label id="clear-label" hidden><span><input type="checkbox" id="clear-photo"> Remove the existing photo</span></label>
+<div class="actions"><button id="save">Save locally</button><button id="cancel" type="button" hidden>Cancel edit</button></div>
+</form><p id="message" role="status"></p></section>
+<section><h2>Records</h2><div class="filters"><label>Search <input id="q" type="search" maxlength="100" placeholder="Item or landmark"></label><label>Record type <select id="filter"><option>All</option><option>Lost</option><option>Found</option></select></label></div><p id="empty">No records to show.</p><div id="records"></div></section></div>
+<section class="data"><h2>Possible pairs</h2><p>Only lost and found items in the same category are compared. Suggestions are not proof of ownership. Photos are for your own visual review and aren't used to score pairs.</p><p id="nomatch">No possible pairs yet.</p><ol id="pairs"></ol></section></main>
+<template id="card"><article><img alt="Object photo" hidden><h3></h3><p class="meta"></p><div class="actions"><button class="edit">Edit</button><button class="remove">Delete</button></div><div class="confirm" hidden><p>Delete this record?</p><div class="actions"><button class="yes">Delete record</button><button class="no">Keep record</button></div></div></article></template>
+</body></html>
