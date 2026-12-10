@@ -1,5 +1,5 @@
 # FindBack
-[Open FindBack on Vercel](https://findback-eosin.vercel.app/) | [Download the Word report](./docs/project-report.docx?raw=true)
+[Open FindBack on Vercel](https://findback-eosin.vercel.app/) | [Download the Word report](./docs/FindBack.docx?raw=true)
 
 A browser-local notebook for lost and found objects. Nothing is posted publicly or sent to anyone, and the site does not verify ownership. Use only object photos and public landmarks, without names, contact details, faces or identifying documents.
 
